@@ -1,5 +1,8 @@
 Task Manager App
 
+## Dowmload Apk:
+[Download APK](https://drive.google.com/file/d/1ZQgTdwjmz_CUx1ZPod2J5JdXd1FjpgoQ/view?usp=sharing)
+
 A modern Flutter-based Task Manager application with Firebase Authentication, Cloud Firestore integration, and motivational quotes support.
 
 ⸻
@@ -124,20 +127,20 @@ Future Improvements
 
 ## App ScreenShots
 
-## Splash
-![splash](screenshots/Splash.png)]
+## Splash Screen
+![splash](screenshots/Splash.png)
 
 ## Reset Password
-![Reset Password](screenshots/resetpass.png)]]
+![Reset Password](screenshots/resetpass.png)
 
 ## Login Screen
-![Login Screen](screenshots/login.png)]]
+![Login Screen](screenshots/login.png)
 
 ## Sign Up Screen
-![SignUp Screen](screenshots/SignIn.png)]]
+![SignUp Screen](screenshots/SignIn.png)
 
 ## Home Screen
-![Home Screen](screenshots/Home.png)]]]
+![Home Screen](screenshots/Home.png)
 ⸻
 
 Developed By
